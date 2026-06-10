@@ -7,7 +7,6 @@ import { getSessionUser, getCart } from '../lib/auth';
 const user = getSessionUser(Astro.request);
 const cartCount = getCart(Astro.request).reduce((s, i) => s + i.qty, 0);
 
-
 const collections = [
   {
     name: 'Fifi Set',
@@ -20,6 +19,7 @@ const collections = [
       '/images/products/fifi/IMG_9606.jpeg',
       '/images/products/fifi/IMG_9633.jpeg',
       '/images/products/fifi/IMG_9635.jpeg',
+      
     ],
     badge: 'Sets',
     accent: 'text-pink-400',
