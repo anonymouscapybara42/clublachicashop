@@ -2,12 +2,12 @@
   "name": "club-la-chica",
   "type": "module",
   "version": "0.0.1",
-  "scripts": {
-    "dev": "astro dev",
-    "start": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
-  },
+ "scripts": {
+  "dev": "astro dev",
+  "build": "astro build",
+  "start": "node start.mjs",
+  "preview": "node start.mjs"
+},
   "dependencies": {
     "@astrojs/node": "^8.3.4",
     "astro": "^4.0.0",
